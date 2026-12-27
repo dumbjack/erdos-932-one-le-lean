@@ -4,5 +4,10 @@
   "theorem_names": [
     "Erdos932.erdos_932.variants.one_le"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }

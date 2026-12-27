@@ -91,6 +91,6 @@
    "inputRev": "v4.36.0",
    "inherited": true,
    "configFile": "lakefile.toml"}],
- "name": "«erdos-150-upper-bound-lean»",
+ "name": "«erdos-932-one-le-lean»",
  "lakeDir": ".lake",
  "fixedToolchain": false}
