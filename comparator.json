@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos932.erdos_932.variants.one_le"
+  ],
+  "enable_nanoda": false
+}
